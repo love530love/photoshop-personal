@@ -1,0 +1,21 @@
+# Build and test artifacts (root-anchored: vendored packages ship dist/)
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Vendored dependencies are the deliverable; only local cache state is ignored
+node_modules/.cache/
+npm-debug.log*
+
+# Photoshop / bridge local state
+.creative-adapters/
+*.tmp.png
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

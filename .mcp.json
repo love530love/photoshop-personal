@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "photoshop-personal": {
+      "command": "${QODER_NODE_RUNTIME}",
+      "args": ["${QODER_PLUGIN_ROOT}/scripts/photoshop-personal.mjs"],
+      "timeout": 360000
+    }
+  }
+}

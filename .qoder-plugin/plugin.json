@@ -1,0 +1,12 @@
+{
+  "name": "photoshop-personal",
+  "displayName": "Photoshop Personal",
+  "version": "0.1.0",
+  "description": "Drive the locally running Adobe Photoshop through ExtendScript, Action Manager, installed Actions, menu commands, and PNG preview evidence.",
+  "descriptionZh": "驱动本机正在运行的 Adobe Photoshop：ExtendScript、Action Manager、已安装动作、菜单命令，并以导出的 PNG 预览作为验收证据。",
+  "author": { "name": "love530love" },
+  "license": "MIT",
+  "keywords": ["qoder-plugin", "photoshop", "mcp", "extendscript", "image-editing", "automation"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

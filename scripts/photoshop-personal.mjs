@@ -109,7 +109,7 @@ const tools = [
   },
 ];
 
-const server = new Server({ name: "photoshop-personal", version: "0.1.0" }, { capabilities: { tools: {} } });
+const server = new Server({ name: "photoshop-personal", version: "0.1.1" }, { capabilities: { tools: {} } });
 server.setRequestHandler(ListToolsRequestSchema, async () => ({ tools }));
 server.setRequestHandler(CallToolRequestSchema, async (request) => {
   const a = request.params.arguments ?? {};
